@@ -1,0 +1,41 @@
+# 图片目录（数据集不推送到 GitHub）
+images/
+
+# 模型权重（二进制大文件，避免推送）
+dog_cat_classification/weights/
+*.pt
+*.pth
+*.pkl
+
+# 输出文件（训练历史、推理结果、生成图表）
+dog_cat_classification/output/
+*.csv
+*.png
+*.pdf
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+*.egg
+dist/
+build/
+
+# 虚拟环境
+venv/
+.venv/
+env/
+.env/
+
+# IDE
+.vscode/
+.idea/
+
+# 临时文件
+*.tmp
+*.log
+
+# 操作系统
+Thumbs.db
+.DS_Store
